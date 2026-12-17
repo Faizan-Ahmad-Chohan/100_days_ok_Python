@@ -1,5 +1,8 @@
-class Users:
-    pass ## just to skip classes, in custon clases
-
-    print()    
-user_1 = Users(   )
+class users:
+    def __init__(self,id,username)
+        self.id=id
+        self.username=username
+        self.followers=0
+        self.folllowing=0
+    def followings(self):
+        
